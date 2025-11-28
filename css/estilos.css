@@ -1,0 +1,492 @@
+/* ==========================================================
+   1. ESTILOS BASE, RESETEO Y ESTRUCTURA
+   ========================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    background-color: #0c1a2d; 
+    color: #f0f0f0; 
+    font-family: Arial, Helvetica, sans-serif; 
+    line-height: 1.6;
+}
+
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+    color: inherit; 
+}
+
+/* ==========================================================
+   2. CONTENEDOR PRINCIPAL
+   ========================================================== */
+
+.contenedor-principal {
+    max-width: 1300px; 
+    width: 90%; 
+    margin: 0 auto; 
+    padding: 20px 0; 
+}
+
+/* ==========================================================
+   3. ENCABEZADO y 4. LOGO
+   ========================================================== */
+
+header {
+    display: flex;
+    justify-content: space-between; 
+    align-items: center;
+    padding-bottom: 20px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1); 
+}
+
+.logo {
+    width: 300px; 
+    height: 150px; 
+    margin: 10px 0;
+    text-indent: -9999px; 
+    overflow: hidden;
+    background-image: url('../imagenes/logo.png'); 
+    background-repeat: no-repeat;
+    background-size: contain; 
+    background-position: left center;
+}
+
+/* ==========================================================
+   5. NAVEGACIÓN PRINCIPAL
+   ========================================================== */
+
+.nav-principal ul li {
+    display: inline-block; 
+    margin-left: 20px; 
+}
+
+.nav-principal ul li a {
+    display: block;
+    padding: 10px 15px; 
+    font-size: 1.1em;
+    font-weight: bold;
+    transition: background-color 0.3s, color 0.3s; 
+}
+
+.nav-principal ul li a:hover {
+    background-color: #3f6087; 
+    color: #ffffff;
+    border-radius: 5px;
+}
+
+.nav-principal ul li a.activo {
+    border-bottom: 3px solid #66ccff; 
+}
+
+/* ==========================================================
+   6. ESTILOS GENERALES Y CATÁLOGO
+   ========================================================== */
+
+main h2 {
+    text-align: center;
+    margin: 40px 0 20px 0;
+    font-size: 2.5em;
+    font-weight: bold;
+}
+
+main > h2 { 
+    text-align: center;
+}
+
+main > h2:first-of-type { 
+    background-color: #f5f5f5; 
+    color: #333; 
+    display: table;
+    margin: 0 auto 40px auto; 
+    padding: 10px 25px;
+    font-size: 1.8em;
+    font-weight: bold;
+    border: 1px solid #ddd;
+    border-radius: 10px;
+    font-family: 'Georgia', serif; 
+}
+
+.galeria-catalogo {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 30px; 
+    padding-bottom: 60px; 
+    width: 80%;
+    margin: 0 auto;
+}
+
+.producto {
+    background-color: #ffffff; 
+    color: #333;
+    text-align: center;
+    border-radius: 15px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    padding: 15px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.producto:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.2); 
+    cursor: pointer; 
+}
+
+.producto img {
+    max-width: 90%; 
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* ==========================================================
+   7. ESTILOS PARA EL FORMULARIO DE CONTACTO
+   ========================================================== */
+
+.seccion-formulario {
+    text-align: center;
+    padding: 40px 0;
+}
+
+.seccion-formulario h2 {
+    display: inline-block; 
+    margin: 0 auto 30px auto; 
+}
+
+.seccion-formulario h3 {
+    font-size: 2em;
+    margin-bottom: 20px;
+    font-weight: bold;
+}
+
+.seccion-formulario p {
+    font-size: 1.1em;
+    max-width: 600px;
+    margin: 0 auto 30px auto; 
+}
+
+.formulario-contacto {
+    max-width: 500px; 
+    margin: 0 auto;
+    padding: 20px;
+    display: flex; 
+    flex-direction: column;
+    gap: 15px;
+}
+
+.formulario-contacto input[type="text"],
+.formulario-contacto input[type="email"],
+.formulario-contacto input[type="tel"],
+.formulario-contacto textarea {
+    width: 100%;
+    background-color: #d3d3d3; 
+    border: 2px solid #ffffff; 
+    border-radius: 20px;
+    padding: 15px 25px; 
+    color: #333; 
+    font-size: 1em;
+}
+
+.formulario-contacto textarea {
+    height: 120px; 
+    resize: none; 
+}
+
+.formulario-contacto ::placeholder {
+    color: #555; 
+    font-weight: bold; 
+}
+
+.formulario-contacto input:focus,
+.formulario-contacto textarea:focus {
+    outline: none; 
+    border: 3px solid #66ccff; 
+}
+
+.formulario-contacto button[type="submit"] {
+    background-color: #66ccff; 
+    color: #0c1a2d; 
+    font-weight: bold;
+    font-size: 1.2em;
+    padding: 15px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer; 
+    margin-top: 10px;
+    transition: background-color 0.3s;
+}
+
+.formulario-contacto button[type="submit"]:hover {
+    background-color: #3f90cc; 
+}
+
+/* ==========================================================
+   8. (FOOTER)
+   ========================================================== */
+
+footer {
+    padding: 0;
+    background-color: #a4b4c7; 
+    color: #333;
+    border-top: none;
+    text-align: left; 
+}
+
+footer > .contenedor-principal {
+    display: flex;
+    justify-content: space-between; 
+    flex-wrap: wrap; 
+    padding: 40px 0;
+    gap: 30px; 
+    align-items: flex-start;
+}
+
+footer h2, footer h3 {
+    color: #333; 
+    margin-bottom: 20px;
+    font-weight: bold;
+    font-size: 1.2em;
+}
+
+.columna-contacto {
+    flex-basis: 30%;
+}
+.columna-contacto address {
+    font-style: normal;
+}
+
+.columna-informacion {
+    flex-basis: 30%;
+}
+
+footer p, footer address {
+    margin-bottom: 8px;
+    font-size: 1em;
+}
+
+footer a {
+    color: #333; 
+    transition: color 0.3s;
+}
+
+footer a:hover {
+    color: #0c1a2d; 
+}
+
+.redes-sociales {
+    margin-top: 25px;
+}
+
+.redes-sociales a img {
+    width: 30px; 
+    height: 30px;
+    margin-right: 15px;
+}
+
+.copyright-barra {
+    background-color: #0c1a2d; 
+    color: #ffffff;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 0.9em;
+}
+
+.copyright-barra a {
+    color: #ffffff;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.copyright-barra a:hover {
+    color: #66ccff;
+}
+
+/* ==========================================================
+   9. ESTILOS PARA LA SECCIÓN DE PORTADA (Inicio)
+   ========================================================== */
+
+#portada {
+    margin-bottom: 0;
+    background-color: #0c1a2d; 
+}
+
+.portada-imagen-contenedor {
+    width: 100vw;
+    position: relative;
+    height: 450px;
+    overflow: hidden;
+    margin-left: calc(50% - 50vw);
+    position: relative;
+}
+
+.portada-imagen-contenedor img {
+    width: 100%;
+    height: auto; 
+    display: block;
+    object-fit: cover;
+    object-position: bottom center;
+}
+
+.portada-barra-texto {
+    background-color: #ffffff; 
+    padding: 30px 0; 
+    color: #ffffff;
+}
+
+.portada-barra-texto h2 {
+    text-align: left; 
+    font-size: 2em; 
+    margin: 0 0 10px 0;
+    font-weight: bold;
+}
+
+.portada-barra-texto p {
+    text-align: left;
+    font-size: 0.8em; 
+    font-weight: normal;
+}
+
+.portada-texto-superpuesto {
+    position: absolute;
+    top: 60%;
+    left:35%; 
+    transform: translate(-50%, -50%);
+    text-align: center;
+    max-width: 900px; 
+    width: 80%;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.portada-texto-superpuesto h2 {
+    color: #ffffff; 
+    font-size: 3em; 
+    margin-bottom: 15px;
+    line-height: 1.2;
+    font-weight: bold;
+    text-align: center;
+}
+
+.portada-texto-superpuesto p {
+    color: #f0f0f0; 
+    font-size: 1.2em; 
+    margin-bottom: 0;
+}
+
+/* ==========================================================
+   11. ESTILOS PARA PRODUCTOS DESTACADOS
+   ========================================================== */
+
+#productos-destacados {
+    text-align: center;
+    padding: 60px 0 60px 0;
+    max-width: 1300px;
+    margin: 60px auto 0 auto;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 50px;
+    flex-wrap: wrap;
+}
+
+.galeria-modelos {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+    flex-basis: 50%;
+    max-width: 600px;
+    margin: 0;
+    justify-self: start;
+}
+
+.galeria-modelos img {
+    width: 100%; 
+    height: 220px;
+    object-fit: cover; 
+    border-radius: 10px; 
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2); 
+    transition: transform 0.3s;
+}
+
+.galeria-modelos img:hover {
+    transform: scale(1.03); 
+}
+
+#productos-destacados p {
+    background-color: #66ccff; 
+    color: #ffffff; 
+    font-size: 1.2em; 
+    line-height: 1.8;
+    padding: 30px; 
+    border-radius: 10px; 
+    text-align: left;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5); 
+    flex-basis: 40%;
+    max-width: 550px;
+    margin: 0;
+    align-self: flex-start;
+}
+
+/* ==========================================================
+   12. ESTILOS PARA LA SECCIÓN DE EXPERIENCIA
+   ========================================================== */
+
+#experiencia {
+    position: relative;
+    margin: 60px auto 40px auto;
+    max-width: 1300px;
+}
+
+.experiencia-imagen-contenedor {
+    width: 100vw;
+    height: 400px;
+    overflow: hidden; 
+    margin-left: calc(50% - 50vw); 
+    position: relative; 
+}
+
+.experiencia-imagen-contenedor img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    object-position: center center;
+    opacity: 0.85;
+    filter: brightness(0.7); 
+}
+
+.experiencia-texto-superpuesto {
+    position: absolute;
+    top: 50%;
+    left: 50%; 
+    transform: translate(-50%, -50%);
+    text-align: center;
+    max-width: 800px;
+    width: 85%;
+    padding: 30px;
+    background-color: rgba(0, 0, 0, 0.5); 
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+}
+
+.experiencia-texto-superpuesto h2 {
+    color: #ffffff; 
+    font-size: 2.5em;
+    margin-bottom: 20px;
+    line-height: 1.2;
+    font-weight: bold;
+    text-align: center; 
+}
+
+.experiencia-texto-superpuesto p {
+    color: #f0f0f0; 
+    font-size: 1.1em;
+    margin-bottom: 0;
+}
